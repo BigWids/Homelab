@@ -1,0 +1,24 @@
+# Secrets and private details: never commit
+secrets.yaml
+*.env
+.env
+*.key
+*.pem
+.storage/
+known_devices.yaml
+
+# Home Assistant runtime files
+home-assistant_v2.db*
+home-assistant.log*
+.cloud/
+tts/
+deps/
+
+# Camera recordings
+recordings/
+clips/
+*.mp4
+
+# OS / editor
+.DS_Store
+.vscode/
